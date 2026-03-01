@@ -1,0 +1,39 @@
+{
+  "name": "organ-fin-billing",
+  "version": "0.1.0",
+  "layer": "organ",
+  "domain": "finance",
+  "description": "Complete billing engine, MLAS revenue split, and EventBridge integration.",
+  "biological_dependencies": [
+    "@webwaka/tissue-fin-subscription"
+  ],
+  "exports": {
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts"
+  },
+  "governance": {
+    "doctrine_1_reusable": true,
+    "doctrine_2_mobile_first": false,
+    "doctrine_3_pwa_first": false,
+    "doctrine_4_offline_first": true,
+    "doctrine_5_nigeria_first": false,
+    "doctrine_6_africa_first": false,
+    "doctrine_7_open_source": true
+  },
+  "test_coverage": {
+    "target": "85%",
+    "current": 0,
+    "verified": false
+  },
+  "deployment": {
+    "npm": "@webwaka/organ-fin-billing",
+    "docker": "webwakahub/organ-fin-billing:latest",
+    "status": "pending"
+  },
+  "created_at": "2026-03-01T10:30:00Z",
+  "last_updated": "2026-03-01T10:30:00Z",
+  "maintainers": [
+    "webwakaagent6"
+  ],
+  "implementation_notes": "Introduces complete domain engine and EventBridge integration. Strict dependency on tissue-fin-subscription only. Implements 5-level MLAS revenue split logic."
+}
